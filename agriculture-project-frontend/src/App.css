@@ -1,0 +1,208 @@
+/* General Styles */
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f0f0f0, #e0e0e0); /* Subtle gradient background */
+  color: #333;
+  animation: fadeInBody 0.8s ease-in-out;
+}
+
+/* Centering the login form */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #000000, #434343); /* Dark gradient background */
+}
+
+/* Form container */
+.form-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  border: 2px solid #d4af37; /* Gold border */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Form heading */
+h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #d4af37; /* Gold */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: 'Roboto', sans-serif;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+/* Input fields */
+input,
+select {
+  margin: 12px 0;
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  background-color: #f1f1f1;
+}
+
+input:focus,
+select:focus {
+  border-color: #d4af37;
+  background-color: #ffffff;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.5); /* Gold glow */
+}
+
+/* Buttons */
+button {
+  margin: 10px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  background-color: #6c757d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Roboto', sans-serif;
+}
+
+button:hover {
+  background-color: #495057;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+  background-color: #343a40;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Navbar Buttons */
+.navbar-button {
+  padding: 8px 14px;
+  font-size: 13px;
+  background-color: #d4af37;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.navbar-button:hover {
+  background-color: #c39e29;
+  transform: scale(1.05);
+}
+
+/* Rent Button */
+.rent-button {
+  background-color: #d4af37;
+  font-size: 14px;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  border: 2px solid #d4af37;
+  border-radius: 8px;
+}
+
+.rent-button:hover {
+  background-color: #c39e29;
+}
+
+/* Role Buttons */
+.role-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.role-buttons button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: 2px solid #d4af37;
+  background-color: transparent;
+  color: #d4af37;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.role-buttons button:hover {
+  background-color: #d4af37;
+  color: white;
+}
+
+.role-buttons button.selected {
+  background-color: #6c757d;
+  color: white;
+  border-color: #6c757d;
+}
+
+/* Messages */
+.message {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #e74c3c; /* Red for errors */
+}
+
+.message.success {
+  color: #2ecc71; /* Green for success */
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  animation: fadeInBody 0.6s ease-in-out;
+}
+
+@keyframes fadeInBody {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  button {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .form-container {
+    padding: 30px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}

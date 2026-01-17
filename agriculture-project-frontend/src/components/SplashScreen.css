@@ -1,0 +1,37 @@
+/* src/components/SplashScreen.css */
+
+.splash-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    
+    background-color: #2D6A4F; /* Or any background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    cursor: pointer;
+  }
+  
+  .logo {
+    width: 350px; /* Increased size */
+    height: auto;
+  }
+  
+  /* Breathing animation */
+  .breathing {
+    animation: breathe 2.5s ease-in-out infinite;
+  }
+  
+  @keyframes breathe {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.15);
+    }
+  }
+
+  
